@@ -3276,6 +3276,18 @@
   "url": "https://chhouse.kr/product/detail.html?product_no=54408"
  },
  {
+  "no": "54409",
+  "category": "쉬운말 > 대",
+  "isbn": "9788936030513",
+  "title": "천연가죽 성서원 큰글자 쉬운말성경 대단본 색인 무지퍼 블랙블루",
+  "price": 47700,
+  "retail": 53000,
+  "size": "150*215*45mm",
+  "pages": "2,368p",
+  "publisher": "성서원 쉬운말성경 편찬위원회",
+  "url": "https://chhouse.kr/product/detail.html?product_no=54409"
+ },
+ {
   "no": "54411",
   "category": "쉬운말 > 대",
   "isbn": "9788936030537",
@@ -3322,6 +3334,18 @@
   "pages": "736p",
   "publisher": "한국찬송가공회/아가페 출판사",
   "url": "https://chhouse.kr/product/detail.html?product_no=54612"
+ },
+ {
+  "no": "54672",
+  "category": "쉬운말 > 대",
+  "isbn": "9788936030544",
+  "title": "성서원 큰글자 쉬운말성경 대단본 색인 무지퍼 버건디",
+  "price": 40500,
+  "retail": 45000,
+  "size": "150*215*45mm",
+  "pages": "2,368p",
+  "publisher": "성서원 쉬운말성경 편찬위원회",
+  "url": "https://chhouse.kr/product/detail.html?product_no=54672"
  },
  {
   "no": "54711",
@@ -4066,5 +4090,41 @@
   "pages": "1,728p",
   "publisher": "생명의말씀사",
   "url": "https://chhouse.kr/product/detail.html?product_no=60858"
+ },
+ {
+  "no": "61178",
+  "category": "성서원 > 중",
+  "isbn": "9788936031053",
+  "title": "천연가죽 고급 만나성경 중합본 개역개정 새찬송가 색인 지퍼 초코",
+  "price": 46800,
+  "retail": 52000,
+  "size": "140*200*35mm",
+  "pages": "성경1120p 찬송가 464p",
+  "publisher": "성서원 편집부",
+  "url": "https://chhouse.kr/product/detail.html?product_no=61178"
+ },
+ {
+  "no": "61179",
+  "category": "성서원 > 특미니",
+  "isbn": "9788936031046",
+  "title": "성서원 군인 만나성경 특미니합본 개역개정 새찬송가 지퍼 프린팅 인덱스",
+  "price": 28800,
+  "retail": 32000,
+  "size": "110*163mm",
+  "pages": "성경1120p",
+  "publisher": "성서원 편집부",
+  "url": "https://chhouse.kr/product/detail.html?product_no=61179"
+ },
+ {
+  "no": "61180",
+  "category": "성서원 > 특미니",
+  "isbn": "9788936031039",
+  "title": "성서원 진 만나성경 특미니합본 개역개정 새찬송가 지퍼 프린팅 인덱스",
+  "price": 28800,
+  "retail": 32000,
+  "size": "110*160*30mm",
+  "pages": "2,112p",
+  "publisher": "성서원 편집부",
+  "url": "https://chhouse.kr/product/detail.html?product_no=61180"
  }
 ]
